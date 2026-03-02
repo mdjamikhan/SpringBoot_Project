@@ -1,0 +1,5 @@
+package com.lpu.demo.entity;
+
+public class Employee {
+
+}

@@ -1,0 +1,19 @@
+package com.lpu.demo.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.lpu.demo.Repository.EmployeeRepository;
+import com.lpu.demo.entity.Employee;
+
+@Service
+public class EmployeeService {
+	
+	@Autowired
+	private EmployeeRepository repo;
+	
+	public Employee saveData(Employee e) {
+		return repo.save(s);
+	}
+
+}
